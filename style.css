@@ -154,6 +154,7 @@ body{
      color:white; 
      margin: .75rem 0 1rem
      }
+     
 
 .social-links{
     /* border: 1px solid white; */
@@ -301,7 +302,7 @@ i{
 }
 .contact-form input::placeholder, .contact-form textarea::placeholder{ color: rgba(255,255,255,0.6) }
 .contact-form input:focus, .contact-form textarea:focus, .contact-form select:focus{ outline: none; box-shadow: 0 8px 24px rgba(2,6,23,.6); border-color: rgba(255,255,255,0.14) }
-.contact-form .btn{ margin-top: .75rem; border: 0 }
+.contact-form .btn{ margin-top: .75rem; }
 .contact-result{ margin-top:.75rem; font-weight:600; color: #fff }
 
 @media (min-width: 768px){
@@ -313,9 +314,26 @@ i{
 .wa-btn span{ color:#fff }
 .wa-btn:hover{ background:#25D366; transform: none }
 .wa-btn:focus{ outline: 3px solid rgba(18,140,126,0.25); outline-offset: 2px }
-
-
-
+#book-submit{
+    background:#000000; color:#fff; border-radius:6px; padding:.45rem .8rem; font-weight:700; display:inline-flex; gap:.5rem; align-items:center; border:0; box-shadow: 0 6px 18px rgba(244, 255, 248, 0.123)
+} 
+#book-submit{
+    color: #fff;
+}
+#port-card{
+    padding: 20px;
+    text-transform: capitalize;
+}
+.book-card{
+    margin-top:150px;
+    width: 100%;
+    height:40%;
+    border-left: 5px solid black;
+    text-transform: uppercase;
+    font-size: 30px;
+    color: #000;
+    padding-left:10px;
+}
 .site-footer{ padding: 1rem 0; color: var(--muted); min-height: 40px; display: flex; align-items: center; }
 
 /* Larger screens */
@@ -483,6 +501,18 @@ i{
     background-position:center;
     background-attachment:scroll;
     background-size: 100%;
+}
+.book-card{
+    margin-top:10px;
+    margin-left:10px;
+    margin-bottom: 20px;
+    width: 90%;
+    height:80%;
+    border-left: 5px solid black;
+    text-transform: uppercase;
+    font-size: 15px;
+    color: #000;
+    padding-left:10px;
 }
 .wa-btn{ background:#25D366; color:#fff; border-radius:6px; padding:.45rem .8rem; font-weight:700; display:inline-flex; gap:.5rem; align-items:center; border:0; box-shadow: 0 6px 18px rgba(37,211,102,.18) }
 }
